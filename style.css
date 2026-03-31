@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+
+  /* PRETO DE VERDADE + logo suave */
+  background-color: #000;
+  background-image: 
+     linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)),
+  url("logo.png");
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1500px;
+}
+
+/* TELA TODA */
+.card {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  padding: 20px;
+}
+/* TITULO */
+h1 {
+  font-size: 26px;
+  letter-spacing: 2px;
+}
+
+/* SUBTITULO */
+h2 {
+  color: #d4af37;
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+/* BOTÃO */
+.btn-topo {
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #d4af37, #f1d27a);
+  border: none;
+  border-radius: 10px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 15px 0;
+  transition: 0.3s;
+}
+
+.btn-topo:hover {
+  box-shadow: 0 0 15px #d4af37;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li::before {
+  content: "• ";
+  color: #d4af37;
+}
+
+/* LINHA */
+.linha {
+  width: 60%;
+  height: 1px;
+  background: #d4af37;
+  margin: 20px 0;
+  opacity: 0.4;
+}
